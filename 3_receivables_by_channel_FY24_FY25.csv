@@ -1,0 +1,5 @@
+financial_year,channel,invoiced,amount_settled,outstanding,average_days_to_pay,weighted_days_to_pay,late_invoice_pct,invoices,customers
+FY2024,Subscription,132833985.2,132833985.2,0,3.85,3.85,0,9600,800
+FY2024,Wholesale,308166012.3,308166012.3,0,56.92,57.11,0.75256,14472,600
+FY2025,Subscription,144573698.3,143822519.4,751178.89,3.85,3.82,0,9600,800
+FY2025,Wholesale,335426325,247578097.8,87848227.2,84.13,83.52,0.6999,14472,600

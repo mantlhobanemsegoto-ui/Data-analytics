@@ -1,0 +1,4 @@
+scenario,period,year_number,incremental_revenue,economic_margin_pct,economic_contribution,fixed_operating_cost,net_benefit
+Base Case,Year 1,1,20000000,0.328,6560000,1800000,4760000
+Base Case,Year 2,2,35000000,0.328,11480000,2300000,9180000
+Base Case,Year 3,3,50000000,0.328,16400000,2800000,13600000
